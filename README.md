@@ -16,10 +16,7 @@
 
 ## About
 
-- 🎓 CSE student at **BRAC University**, Dhaka, Bangladesh (graduating 2027)
-- 💼 Looking for **backend / full-stack developer** roles in banking, fintech and product companies
-- 🏦 Interested in secure APIs, correct money movement and well-tested code
-- 🌱 Currently building: Spring Boot services with PostgreSQL, Docker and CI/CD
+- CSE student at **BRAC University**, Dhaka, Bangladesh (graduating 2027)
 
 ---
 
@@ -35,7 +32,7 @@
 
 ## Featured Project
 
-### 🏦 [Mini Banking API](https://github.com/didarulnayan/mini-banking-api)
+### [Mini Banking API](https://github.com/didarulnayan/mini-banking-api)
 
 A banking backend with a customer and admin web app, built end to end and deployed ([live demo](https://mini-banking-api.vercel.app)).
 
